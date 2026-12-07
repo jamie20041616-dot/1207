@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>浮島公園</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script src="libraries/p5.min.js"></script>
+    <script src="libraries/p5.sound.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  </head>
+
+  <body>
+    <button id="camera-toggle" type="button" aria-pressed="false">攝影機控制：關閉</button>
+    <details id="player-panel" open>
+      <summary>角色玩家設定</summary>
+      <form id="player-form">
+        <label class="player-name-field" for="player-nickname">玩家暱稱
+          <input id="player-nickname" name="nickname" type="text" maxlength="16" value="玩家" autocomplete="nickname">
+        </label>
+        <div class="player-color-row">
+          <label for="player-shirt-color">上衣顏色
+            <input id="player-shirt-color" name="shirtColor" type="color" value="#397d91">
+          </label>
+          <label for="player-hair-color">頭髮顏色
+            <input id="player-hair-color" name="hairColor" type="color" value="#493326">
+          </label>
+        </div>
+        <div class="player-option-row">
+          <label for="player-hat"><input id="player-hat" name="hasHat" type="checkbox"> 戴帽子</label>
+          <label for="player-backpack"><input id="player-backpack" name="hasBackpack" type="checkbox"> 背背包</label>
+          <label for="player-pet"><input id="player-pet" name="hasPet" type="checkbox"> 帶寵物</label>
+        </div>
+        <button class="player-submit" type="submit">套用角色設定</button>
+        <p id="player-status" role="status" aria-live="polite">點擊任一平台或橋面，讓角色移動到該處。</p>
+      </form>
+    </details>
+    <script src="scene.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
